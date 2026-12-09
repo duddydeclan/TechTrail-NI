@@ -24,3 +24,7 @@
   }
   if (document.readyState !== 'loading') fill(); else document.addEventListener('DOMContentLoaded', function () { fill(); });
 })();
+// Lets the site install as an app and open offline
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+}

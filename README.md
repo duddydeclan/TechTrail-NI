@@ -11,6 +11,7 @@ Plain HTML, CSS and JavaScript with no build step. Edit the files directly.
 - `assets/style.css` is the look, and `assets/site.js` fills your details into every page.
 - `img/` holds the slide previews and logos, `downloads/` holds the free sample files and `fonts/` holds Poppins (SIL Open Font License, so keep its notice).
 - `brand/` holds the logo and icon files in SVG and PNG.
+- `manifest.webmanifest`, `sw.js` and `icons/` let the site install as an app and open offline. When you add a page, add its file name to the `CORE` list in `sw.js`.
 
 The pages were first produced by a Python generator that no longer exists. The HTML here is now the master copy.
 
@@ -25,10 +26,9 @@ To add a free sample, copy the file into `downloads/` and link it from `free-sam
 
 ## Hosting
 
-This repository is private. GitHub Pages only publishes private repositories on a paid GitHub plan, so either:
+This repository is public and published with GitHub Pages (Settings, Pages, Deploy from a branch, `main`, root) at `https://duddydeclan.github.io/TechTrail-NI/`. All links are relative, so the site also works unchanged on a custom domain.
 
-- connect this repository to Cloudflare Pages or Netlify, which publish private repositories on their free plans, or
-- make the repository public and turn on GitHub Pages under Settings, Pages, Deploy from a branch, `main`, root.
+Visitors can install the site as an app: on a phone, Add to Home Screen; on a laptop, the install icon in the address bar.
 
 Everything in this repository is served as it is, including `downloads/`.
 
